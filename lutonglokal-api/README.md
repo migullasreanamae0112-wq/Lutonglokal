@@ -1,2 +1,2 @@
-Reana Mae C. Migullas
+Reana Mae C. Migullas &
 Zharien Fauth G. Dadios
